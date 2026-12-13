@@ -16,8 +16,8 @@ RewriteRule ^cgi-bin/ - [L]
 
 # Internal rewrite: /foo -> /keluhkampus.my.id/foo
 # (Apache ngerjakan rewrite di server side; browser cuma liat URL asli)
-RewriteCond %{REQUEST_URI} !^/?keluhkampus\.my\.id/
-RewriteRule ^(.*)$ /keluhkampus.my.id/$1 [L]
+RewriteCond %{REQUEST_URI} !^/?keluhkampus\.id/
+RewriteRule ^(.*)$ /keluhkampus.id/$1 [L]
 
 # Block akses ke file sensitif (anti kebocoran)
 <FilesMatch "^\.env|^\.env\.|package\.json|package-lock\.json|yarn\.lock|^\.git">

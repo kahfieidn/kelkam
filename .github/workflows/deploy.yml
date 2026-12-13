@@ -4,7 +4,7 @@ on:
   push:
     branches:
       - main
-  workflow_dispatch:
+  workflow_dispatch: # Memungkinan trigger manual dari tab Actions di GitHub
 
 permissions:
   contents: read
